@@ -1,5 +1,5 @@
 .page-header {
-    background-color: #54bb04;
+    background-color: #C25100;
     margin-top: 0;
     margin-bottom: 40px;
     padding: 20px 20px 20px 40px;
@@ -10,8 +10,8 @@
 .page-header h1 a:visited,
 .page-header h1 a:active {
     color: #ffffff;
-    font-family: 'Unbounded', cursive;
-    font-size: 46pt;
+    font-family: 'Lobster', cursive;
+    font-size: 36pt;
     text-decoration: none;
 }
 
